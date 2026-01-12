@@ -1,0 +1,21 @@
+# Datasets
+data/
+anchor/
+positive/
+negative/
+lfw/
+
+# Models & checkpoints
+training_checkpoints/
+*.keras
+*.h5
+*.ckpt
+*.data-*
+*.index
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
